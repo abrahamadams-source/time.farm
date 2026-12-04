@@ -41,6 +41,7 @@ main { padding: 3rem 1.6rem 5rem; }
   .work .plates { grid-column: 1; grid-row: 1; }
   .work .desc { margin-bottom: 1.5rem; }
   .work .essay-link { margin: -.5rem 0 0; }
+  .work h1 .hang { margin-left: -.4em; }
 }
 .work .desc a { color: var(--mute); white-space: nowrap; }
 .work .desc a:hover { color: var(--ink); }
